@@ -6,6 +6,6 @@ def can_create(people, total_sar):
 
 
 def order_status(total_sar):
-    if total_sar <= 100:
+    if total_sar < 100:
         return "on_hold"
     return "ready"
