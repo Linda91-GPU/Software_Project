@@ -18,5 +18,5 @@ A system that manages group orders for 2 to 6 people and ensures that each order
 ## Team
 Linda Hamedi ( Product Owner )
 Lama Albabtain ( Software Developer )
-| Member 3 | QA Tester |
+Haya Alshehri ( QA Tester )
 Yara AlWahhabi ( QA Engineer )
