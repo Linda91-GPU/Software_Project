@@ -19,4 +19,4 @@ A system that manages group orders for 2 to 6 people and ensures that each order
 Linda Hamedi ( Product Owner )
 Lama Albabtain ( Software Developer )
 Haya Alshehri ( QA Tester )
-Yara AlWahhabi ( QA Engineer )
+Yara AlWahhabi ( QA Engineer ).
