@@ -3,9 +3,13 @@ from rules import can_create, order_status
 
 LIMIT_CASES = [
     # Add two participant limit cases here.
+    (6, 100, True),
+    (7, 100, False),
 ]
 SPECIAL_CASES = [
     # Add two order status boundary cases here.
+    (99, "on_hold"),
+    (100, "ready"),
 ]
 
 def run_tests():
